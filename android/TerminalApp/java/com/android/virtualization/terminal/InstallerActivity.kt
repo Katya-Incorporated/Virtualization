@@ -101,7 +101,7 @@ public class InstallerActivity : BaseActivity() {
     override fun onResume() {
         super.onResume()
 
-        if (Build.isDebuggable() && fromSdCard().exists()) {
+        if (fromSdCard().exists()) {
             showSnackBar("Auto installing", Snackbar.LENGTH_LONG)
             requestInstall()
         }
